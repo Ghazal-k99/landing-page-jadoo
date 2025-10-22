@@ -1,0 +1,402 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+    <!-- Bootstrap CSS -->
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet">
+
+    <link rel="stylesheet" href="style.css">
+
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Volkhov:ital,wght@0,400;0,700;1,400;1,700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
+    <img src="./assets/Decore (1).png" alt="Decoration" class="background-decor">
+    <!-- NAV -->
+    <nav class="navbar navbar-expand-lg bg-transparent content">
+        <div class="container">
+            <a class="navbar-brand d-flex align-items-center" href="/">
+                <img src="./assets/svg/Logo (1).svg" alt="Logo" class="me-2">
+            </a>
+
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarSupportedContent" 
+                aria-controls="navbarSupportedContent" aria-expanded="false" aria-label="Toggle navigation">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+
+            <div class="collapse navbar-collapse" id="navbarSupportedContent">
+                <ul class="navbar-nav mx-auto mb-2 mb-lg-0 gap-5 text-center">
+                    <li class="nav-item"><a class="nav-link" href="#">Destinations</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Hotels</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Flights</a></li>
+                    <li class="nav-item"><a class="nav-link" href="#">Bookings</a></li>
+                    <li class="nav-item hide-lg"><a class="nav-link" href="#">Login</a></li>
+                    <li class="nav-item hide-lg"><a class="nav-link" href="#">Sign Up</a></li>
+                    <li class="nav-item dropdown hide-lg">
+                        <a class="nav-link dropdown-toggle" href="#" role="button" data-bs-toggle="dropdown" aria-expanded="false">
+                            EN
+                        </a>
+                        <ul class="dropdown-menu">
+                            <li><a class="dropdown-item" href="#">AR</a></li>
+                            <li><a class="dropdown-item" href="#">EN</a></li>
+                        </ul>
+                </ul> 
+                <div class="button-group d-flex gap-5">
+                    <button class="btn" type="button">Login</button>
+                    <button class="btn btn-outline-secondary" type="button">Sign Up</button>
+                    <div class="dropdown">
+                        <button class="btn dropdown-toggle" type="button" data-bs-toggle="dropdown" aria-expanded="false">EN</button>
+                        <ul class="dropdown-menu">
+                        <li><a class="dropdown-item" href="#">AR</a></li>
+                        <li><a class="dropdown-item" href="#">EN</a></li>
+                        </ul>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </nav>
+    <!-- HERO SECTION -->
+    <section class="hero container d-flex flex-wrap justify-content-between align-items-center mt-5 content ">
+        <div class="hero-text d-flex flex-column justify-content-center gap-1 ">
+            <p class="hero-danger-text">Best Destinations around the world</p>
+            <h1 >Travel, enjoy and live a new and full life</h1>
+            <p class="hero-p">Built Wicket longer admire do barton vanity itself do in it.</br> Preferred to sportsmen it engrossed listening. Park gate</br> sell they west hard for the.</p>
+            <div class="d-flex gap-3 align-items-center"> 
+                <button class="find-out-btn btn btn-warning px-4 py-2 fs-6 fw-semibold" type="button">
+                    Find out more
+                </button>
+
+                <button class="btn d-flex justify-content-center align-items-center gap-2 px-3 py-2 border-0 bg-transparent" type="button">
+                    <div class="play-btn-container d-flex justify-content-center align-items-center">
+                        <img src="./assets/svg/play-icon.svg" alt="Play-icon" width="10px" height="10px">
+                    </div>    
+                    <span class="fw-semibold text-dark">Play Demo</span>
+                </button>
+            </div>
+
+        </div>
+        <div>
+            <img src="./assets/girl.png" alt="Girl" class="hero-img img-fluid">
+        </div>
+    </section>
+    <!--CATEGORY-->
+    <img src="./assets/svg/category-sec-decor.svg" alt="Decoration" class="categort-sec-decor">
+    <div class="categorySec d-flex flex-column justify-content-between align-items-center text-center mt-5 content">
+        <h6 class="sec-title-sm">CATEGORY </h6>
+        <h1 class="sec-title">We Offer Best Services</h1>
+
+        <div class="category-list container d-flex flex-wrap justify-content-between align-items-center">
+
+            <!-- Card 1 -->
+            <div class="category-card d-flex flex-column justify-content-center align-items-center">
+            <img src="./assets/svg/category-decore.svg" alt="decore" class="category-card-decore">
+            <div class="category-card-content">
+                <img src="./assets/svg/sat.svg" alt="sat" class="category-img">
+                <h5>Calculated Weather</h5>
+                <p>Built Wicket longer admire do barton vanity itself do in it.</p>
+            </div>
+            </div>
+
+            <!-- Card 2 -->
+            <div class="category-card d-flex flex-column justify-content-center align-items-center">
+            <img src="./assets/svg/category-decore.svg" alt="decore" class="category-card-decore">
+            <div class="category-card-content">
+                <img src="./assets/svg/airport.svg" alt="airport" >
+                <h5>Best Flights</h5>
+                <p>Engrossed listening. Park gate sell they west hard for the.</p>
+            </div>
+            </div>
+
+            <!-- Card 3 -->
+            <div class="category-card d-flex flex-column justify-content-center align-items-center">
+            <img src="./assets/svg/category-decore.svg" alt="decore" class="category-card-decore">
+            <div class="category-card-content">
+                <img src="./assets/svg/mic.svg" alt="mic" class="category-img">
+                <h5>Local Events</h5>
+                <p>Barton vanity itself do in it. Preferd to men it engrossed listening.</p>
+            </div>
+            </div>
+
+            <!-- Card 4 -->
+            <div class="category-card d-flex flex-column justify-content-center align-items-center">
+            <img src="./assets/svg/category-decore.svg" alt="decore" class="category-card-decore">
+            <div class="category-card-content">
+                <img src="./assets/svg/setting.svg" alt="setting" class="category-img">
+                <h5>Customization</h5>
+                <p>We deliver outsourced aviation services for military customers.</p>
+            </div>
+            </div>
+
+        </div>
+    </div>
+
+    <!--Top Selling-->
+    <img src="./assets/svg/top-selling-decor.svg" alt="Decoration" class="top-selling-sec-decor">
+    <section class="top-selling-sec d-flex flex-column justify-content-between align-items-center text-center mt-5 content">
+        <h6 class="sec-title-sm">Top Selling </h6>
+        <h1 class="sec-title">Top Destinations</h1>
+
+        <div class="category-list container d-flex flex-wrap justify-content-between align-items-center gap-4">
+            
+            <!-- CARD 1 -->
+            <div class="top-selling-card text-center">
+                <div class="top-selling-img">
+                    <img src="./assets/rome.png" alt="rome" class="main img-fluid">
+                </div> 
+                <div class="top-selling-text">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h4>Rome, Italy</h4>
+                        <p class="hero-grey-p">$5.42k</p>
+                    </div>
+                    <div class="d-flex justify-content-start gap-3">
+                        <img src="./assets/svg/arrow.svg" alt="arrow">
+                        <span>10 Days Trip</span>
+                    </div>
+                </div>    
+            </div>
+
+            <!-- CARD 2 -->
+            <div class="top-selling-card text-center">
+                <div class="top-selling-img">
+                    <img src="./assets/london.jpg" alt="london" class="main img-fluid">
+                </div> 
+                <div class="top-selling-text">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h4>London, UK</h4>
+                        <p class="hero-grey-p">$4.2k</p>
+                    </div>
+                    <div class="d-flex justify-content-start gap-3">
+                        <img src="./assets/svg/arrow.svg" alt="arrow">
+                        <span>10 Days Trip</span>
+                    </div>
+                </div>    
+            </div>
+
+            <!-- CARD 3 -->
+            <div class="top-selling-card text-center">
+                <div class="top-selling-img">
+                    <img src="./assets/europe.png" alt="europe" class="main img-fluid">
+                </div> 
+                <div class="top-selling-text">
+                    <div class="d-flex justify-content-between align-items-center">
+                        <h4>Full Europe</h4>
+                        <p class="hero-grey-p">$15k</p>
+                    </div>
+                    <div class="d-flex justify-content-start gap-3">
+                        <img src="./assets/svg/arrow.svg" alt="arrow">
+                        <span>10 Days Trip</span>
+                    </div>
+                </div>    
+            </div>
+
+        </div>
+    </section>
+
+
+    <!--Easy and Fast-->
+    <section class="trip-to-grice-sec">
+        <img src="./assets/trip-decore.png" alt="decore" class="trip-decore" >
+        <div class="container d-flex flex-wrap justify-content-center align-items-center gap-5">
+            <div class="easy-sec d-flex flex-column justify-content-start align-items-start mt-5 ">
+                <h6 class="sec-title-sm">Easy and Fast </h6>
+                <h1 class="sec-title">Book your next trip in 3 easy steps</h1>
+                <div class="d-flex flex-column gap-4">
+                    <div class="d-flex justify-content-start align-items-center gap-3">
+                        <img src="./assets/svg/rec.svg" alt="rec">
+                        <div>
+                            <h6>Choose Destination</h6>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Urna, tortor tempus. </p>
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-center align-items-center gap-3">
+                        <img src="./assets/svg/swim.svg" alt="swim">
+                        <div>
+                            <h6>Make Payment</h6>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Urna, tortor tempus. </p>
+                        </div>
+                    </div>
+                    <div class="d-flex justify-content-center align-items-center gap-3">
+                        <img src="./assets/svg/car.svg" alt="car">
+                        <div>
+                            <h6>Reach Airport on Selected Date</h6>
+                            <p>Lorem ipsum dolor sit amet, consectetur adipiscing elit. Urna, tortor tempus. </p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+            <div>
+            <div class="trip-to-grice-card px-4 py-4">
+                <img src="./assets/trip-girl.png" alt="trip-girl" class="img-fluid">
+                <h6 class="sec-title-sm mt-4">Trip To Greece</h6>
+                <p>14-29 June | by Robbin joseph</p> 
+                <div class="d-flex justify-content-start align-items-center gap-3">
+                    <img src="./assets/svg/leaf.svg" alt="leaf" >
+                    <img src="./assets/svg/map.svg" alt="map">
+                    <img src="./assets/svg/send.svg">
+                </div> 
+                <div class="d-flex justify-content-start align-items-center gap-4">
+                    <img src="./assets/svg/building.svg" alt="building">
+                    <p>24 people going</p>
+                </div>
+            </div>
+        </div>
+    </section> 
+
+    <!--Testimonials-->
+    
+    <section class="container d-flex flex-wrap justify-content-center align-items-center ">
+        <div class="easy-sec d-flex flex-column justify-content-start align-items-start mt-5 ">
+            <h6 class="sec-title-sm">Testimonials</h6>
+            <h1 class="sec-title">What people say about Us.</h1>
+        </div> 
+        <div class="testimonials-swiper d-flex justify-content-center align-items-center gap-5">
+            <div class="testimonials-container position-relative" style="min-width:350px;">
+                <!-- Testimonial 1 -->
+                <div class="testimonial-item active">
+                <div class="mike-tylor-sec d-flex flex-column justify-content-start align-items-start p-4 shadow rounded-4">
+                    <img src="./assets/svg/mike-tylor.svg" alt="mike-pic" class="mike-pic mb-3">
+                    <p>"On the Windows talking painted pasture yet its express parties use."</p>
+                    <h6>Mike Taylor</h6>
+                    <p>Lahore, Pakistan</p>
+                </div>
+                </div>
+
+                <!-- Testimonial 2 -->
+                <div class="testimonial-item d-none">
+                <div class="mike-tylor-sec d-flex flex-column justify-content-start align-items-start p-4 shadow rounded-4">
+                    <img src="./assets/svg/mike-tylor.svg" alt="mike-pic" class="mike-pic mb-3">
+                    <p>"Amazing travel experience! The service was exceptional and the destinations were breathtaking."</p>
+                    <h6>Sarah Johnson</h6>
+                    <p>New York, USA</p>
+                </div>
+                </div>
+
+                <!-- Testimonial 3 -->
+                <div class="testimonial-item d-none">
+                <div class="mike-tylor-sec d-flex flex-column justify-content-start align-items-start p-4 shadow rounded-4">
+                    <img src="./assets/svg/mike-tylor.svg" alt="mike-pic" class="mike-pic mb-3">
+                    <p>"Outstanding customer service and well-organized trips. Every detail was taken care of perfectly."</p>
+                    <h6>Ahmed Hassan</h6>
+                    <p>Cairo, Egypt</p>
+                </div>
+                </div>
+            </div> 
+            <div class="arrow-sec d-flex flex-column gap-4">
+                <button id="prevBtn" class="arrow-btn">
+                 <img src="./assets/svg/top-arrow.svg" alt="top-arrow" >
+                </button>
+                <button id="nextBtn" class="arrow-btn"> 
+                    <img src="./assets/svg/down-arrow.svg" alt="down-arrow">
+                </button>    
+            </div> 
+        </div>     
+    </section> 
+    <!--Logoes-->
+    <div class="logoes-sec container d-flex flex-wrap justify-content-between align-items-center my-5 content">
+        <div>
+            <img src="./assets/svg/axon.svg" alt="axon" class="logo-icon">
+        </div>
+        <div>
+            <img src="./assets/svg/jetstar.svg" alt="jetstar" class="logo-icon">
+        </div>
+        <div>
+            <img src="./assets/svg/expedia.svg" alt="expedia" class="logo-icon">
+        </div>
+        <div>
+            <img src="./assets/svg/qantas.svg" alt="qantas" class="logo-icon">
+        </div>
+        <div>
+            <img src="./assets/svg/litalia.svg" alt="litalia" class="logo-icon">
+        </div>
+    </div>
+    <!--Subscribe-->
+    
+    <section class="subscribe-sec d-flex justify-content-center align-items-center py-5">
+        <img src="./assets/svg/send-icon.svg" alt="send-icon" class="send-icon">
+        <img src="./assets/svg/subscribe-sec-decore.svg" alt="decor" class="subscribe-sec-decore">
+        <img src="./assets/subscribe-bg-decore.png" alt="decore">
+        <div class="subscribe-content d-flex flex-column gap-5">
+            <h3>Subscribe to get information, latest news and other interesting offers about Jadoo</h3>
+            <div class="input-sec d-flex flex-wrap align-items-center gap-5">
+                <div class="input-with-icon">  
+                    <input type="email" placeholder="Your email" class="email-input">
+                </div> 
+                <button class="subscribe-btn btn btn-danger px-4 py-2 fs-6 fw-semibold" type="button">Subscribe</button>
+            </div>
+        </div>
+    </section>
+
+    <!--Footer-->
+    <footer >
+        <div class="container d-flex flex-wrap justify-content-between align-items-center">
+            <div class="d-flex flex-column gap-2">
+                <img src="./assets/svg/footer-logo.svg" alt="Logo">
+                <p>Book your trip in minute, get full <br> for much longer.</p>
+            </div>
+        
+            <div class="d-flex flex-column gap-2">
+                <h5>Company</h5>
+                <p>About</p>
+                <p>Careers</p>
+                <p>Mobile</p>
+            </div>
+            <div class="d-flex flex-column gap-2">
+                <h5>Contact</h5>
+                <p>Help/FAQ</p>
+                <p>Press</p>
+                <p>Affiliates</p>
+            </div>
+            <div class="d-flex flex-column gap-2">
+                <h5>More</h5>
+                <p>Airlinefees</p>
+                <p>Airline</p>
+                <p>Low fare tips</p>
+            </div>
+            <div>
+                <div class="d-flex">
+                    <img src="./assets/svg/facebook.svg" alt="facebook" class="me-2">
+                    <img src="./assets/svg/instagram.svg" alt="instagram" class="me-2">
+                    <img src="./assets/svg/twitter.svg" alt="twitter" class="me-2">
+                </div>
+                <p class="mt-2">Discover our app</p>
+                <div>
+                    <img src="./assets/svg/Google Play.svg" alt="googleplay" class="me-2">
+                    <img src="./assets/svg/play store.svg" alt="playstore">
+                </div>
+            </div>
+        </div>    
+        <div class="d-flex justify-content-center align-items-center py-5">
+            <p>All rights reserved@jadoo.co</p>
+        </div>
+    </footer>
+    <!-- Bootstrap -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
+    <script>
+    const testimonials = document.querySelectorAll('.testimonial-item');
+    const nextBtn = document.getElementById('nextBtn');
+    const prevBtn = document.getElementById('prevBtn');
+    let currentIndex = 0;
+
+    function showTestimonial(index) {
+      testimonials.forEach((item, i) => {
+        item.classList.add('d-none');
+        if (i === index) item.classList.remove('d-none');
+      });
+    }
+
+    nextBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex + 1) % testimonials.length;
+      showTestimonial(currentIndex);
+    });
+
+    prevBtn.addEventListener('click', () => {
+      currentIndex = (currentIndex - 1 + testimonials.length) % testimonials.length;
+      showTestimonial(currentIndex);
+    });
+  </script>
+</body>
+</html>
